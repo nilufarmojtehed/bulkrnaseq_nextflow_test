@@ -12,14 +12,14 @@ include { FEATURECOUNTS } from './modules/featurecounts.nf'
 
 params {
 	// 1 input di fastp
-	reads: String = '/home/tigem/n.mojtehed/data_training/fastqs/*_R1_001.fastq.gz'//path per i fastq 
+	reads: String // es. '/path/to/fastqs/*_R1_001.fastq.gz'
 	suffix: String = '_R1_001.fastq.gz'
 
 	// 9 input di STAR_ALIGN
-	star_index: Path = '/home/tigem/n.mojtehed/data_training/star_index' //path per l'indice STAR
+	star_index: Path  //path per l'indice STAR
 
 	// 20 input di FEATURECOUNTS
-    gtf: String = '/home/tigem/n.mojtehed/data_training/alignment/reference/Homo_sapiens.GRCh38.114.gtf'
+    gtf: String  //path per il file gtf
     strandedness: Integer = 1
     feature_type: String = 'exon'
     attribute: String    = 'gene_id'

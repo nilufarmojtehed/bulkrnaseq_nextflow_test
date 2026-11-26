@@ -1,0 +1,3 @@
+reads: "/path/to/fastqs/*_R1_001.fastq.gz"
+star_index: "/path/to/star_index"
+gtf: "/path/to/annotation.gtf"
