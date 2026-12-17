@@ -2,6 +2,8 @@
 
 process FEATURECOUNTS {
 
+    container 'community.wave.seqera.io/library/subread:2.1.1--ab75f84c2fa06990'
+    
     input:
     path bams
     path gtf

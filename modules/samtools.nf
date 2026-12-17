@@ -3,6 +3,8 @@
 process SAMTOOLS_QC {
     tag "$sample"
 
+    container 'community.wave.seqera.io/library/samtools:1.17--eabfdf346ad29829'
+
     input:
     tuple val(sample), path(bam)
 

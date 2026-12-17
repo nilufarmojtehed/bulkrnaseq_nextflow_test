@@ -1,5 +1,11 @@
-results/
+results*/
 work/
 .nextflow/
 .nextflow.log*
 params.yaml
+
+# dati pesanti
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai

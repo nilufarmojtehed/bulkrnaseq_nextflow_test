@@ -3,8 +3,8 @@
 process FASTP {
 	tag "$sample" //praticamente questa è un etichetta che nextflow associa ad ogni task, in questo caso gli associa il nome del sample
 	
-	// container 'incolla link container' se usi docker
-
+	// container 'incolla link container' se usi docker/singularity
+	container 'community.wave.seqera.io/library/fastp:1.4.0--8808d8f6dbcbc281'
 	input: 
 	tuple val(sample), path(reads)
 

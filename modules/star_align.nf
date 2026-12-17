@@ -3,6 +3,8 @@
 process STAR_ALIGN {
     tag "$sample"
 
+    container 'community.wave.seqera.io/library/star:2.7.11b--5300af0cf0d14492'
+
     input:
     tuple val(sample), path(reads)
     path star_index // p.s. indice deve essere costruito con la stessa versione di STAR che userai per l'allineamento
